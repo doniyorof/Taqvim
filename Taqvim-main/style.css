@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+}
+
+.wrap {
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.p {
+    text-align: center;
+    padding: 15px 220px 5px 225px;
+    font-size: 20px;
+    background-color: aqua;
+}
+
+table,
+.head,
+.bodywhite,
+.bodyorange {
+    border: 1px solid black;
+    border-collapse: collapse;
+    text-align: center;
+    padding: 3px 30px;
+}
+
+.div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 15px;
+    padding: 0 0 10px 30px;
+    font-size: 20px;
+    color: rgb(118, 4, 4);
+}
+
+.head {
+    background-color: rgb(50, 232, 50);
+}
+
+.bodyorange {
+    background-color: orange;
+}
